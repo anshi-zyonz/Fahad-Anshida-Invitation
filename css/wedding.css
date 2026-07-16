@@ -1427,6 +1427,14 @@ img {
 ════════════════════════════════════════════ */
 @media (max-height: 820px) {
 
+  .bismillah {
+    top: calc(max(env(safe-area-inset-top, 0px), 54px) + 30px);
+  }
+
+  .splash-invite {
+    top: calc(max(env(safe-area-inset-top, 0px), 54px) + 125px);
+  }
+
   .splash-names-block {
     top: calc(max(env(safe-area-inset-top, 0px), 54px) + 185px);
     gap: 12px;
@@ -1501,14 +1509,18 @@ img {
 ════════════════════════════════════════════ */
 @media (max-height: 700px) {
 
+  .bismillah {
+    top: calc(max(env(safe-area-inset-top, 0px), 44px) + 15px);
+  }
+
   /* Compress the names block upward to give countdown room */
   .splash-invite {
-    top: calc(max(env(safe-area-inset-top, 0px), 44px) + 210px);
+    top: calc(max(env(safe-area-inset-top, 0px), 44px) + 95px);
     font-size: 10px;
   }
 
   .splash-names-block {
-    top: calc(max(env(safe-area-inset-top, 0px), 44px) + 165px);
+    top: calc(max(env(safe-area-inset-top, 0px), 44px) + 140px);
     gap: 8px;
   }
 
