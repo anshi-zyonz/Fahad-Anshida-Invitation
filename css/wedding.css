@@ -375,7 +375,7 @@ img {
   flex-direction: column;
   align-items: center;
   font-family: var(--font-angella);
-  font-size: clamp(32px, 9vw, 44px);
+  font-size: clamp(38px, 10vw, 50px);
   font-weight: 400;
   color: var(--primary-dark);
   text-align: center;
@@ -387,7 +387,7 @@ img {
 .splash-ampersand {
   font-family: 'AppleGaramond', Georgia, serif;
   font-style: italic;
-  font-size: 26px;
+  font-size: 30px;
   color: var(--primary-dark);
   text-align: center;
   line-height: 1;
@@ -396,7 +396,7 @@ img {
 /* ── Bride name ──────────────────────────── */
 .splash-bride {
   font-family: var(--font-angella);
-  font-size: clamp(32px, 9vw, 44px);
+  font-size: clamp(38px, 10vw, 50px);
   font-weight: 400;
   color: var(--primary-dark);
   text-align: center;
@@ -760,7 +760,7 @@ img {
   flex-direction: column;
   align-items: center;
   font-family: var(--font-angella);
-  font-size: clamp(32px, 9vw, 44px);
+  font-size: clamp(38px, 10vw, 50px);
   font-weight: 400;
   color: var(--primary-dark);
   text-align: center;
@@ -772,7 +772,7 @@ img {
 .dh-ampersand {
   font-family: 'AppleGaramond', Georgia, serif;
   font-style: italic;
-  font-size: 26px;
+  font-size: 30px;
   color: var(--primary-dark);
   text-align: center;
   line-height: 1;
@@ -781,7 +781,7 @@ img {
 /* Bride: Henna Shireen, centered */
 .dh-bride {
   font-family: var(--font-angella);
-  font-size: clamp(32px, 9vw, 44px);
+  font-size: clamp(38px, 10vw, 50px);
   font-weight: 400;
   color: var(--primary-dark);
   text-align: center;
@@ -1440,12 +1440,12 @@ img {
   .splash-bride,
   .dh-groom,
   .dh-bride {
-    font-size: clamp(28px, 8vw, 38px);
+    font-size: clamp(32px, 9vw, 44px);
   }
 
   .splash-ampersand,
   .dh-ampersand {
-    font-size: 22px;
+    font-size: 26px;
   }
 
   /* Shrink countdown boxes */
@@ -1507,12 +1507,12 @@ img {
   .splash-bride,
   .dh-groom,
   .dh-bride {
-    font-size: clamp(24px, 7vw, 32px);
+    font-size: clamp(28px, 8vw, 38px);
   }
 
   .splash-ampersand,
   .dh-ampersand {
-    font-size: 18px;
+    font-size: 22px;
   }
 }
 
