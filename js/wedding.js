@@ -292,8 +292,8 @@ if (musicPillDet) musicPillDet.addEventListener('click', toggleMusic);
    DOWNLOAD CARD BUTTON
 ════════════════════════════════════════════ */
 async function downloadWeddingCard(btn) {
-  const CARD_URL = 'assets/wedding-card.png';
-  const FILENAME = 'Fahad-Anshida-WeddingCard.png';
+  const CARD_URL = 'assets/wedding-card 1.png';
+  const FILENAME = 'Fahad-Anshida-WeddingCard 1.png';
 
   const origText = btn.textContent;
   btn.textContent = 'Downloading…';
@@ -309,7 +309,7 @@ async function downloadWeddingCard(btn) {
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
       await navigator.share({
         files: [file],
-        title: 'Mohammed & Henna — Wedding Card',
+        title: 'fahad & Anshida  — Wedding Card',
         text: 'You\'re invited! ✨'
       });
     } else {
@@ -390,7 +390,7 @@ if (typeof lucide !== 'undefined') lucide.createIcons();
         el.innerHTML = dict[key];
       }
     });
-    
+
     // Handle RTL for Arabic
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
