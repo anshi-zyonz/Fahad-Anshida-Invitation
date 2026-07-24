@@ -1367,7 +1367,7 @@ img {
 
 .download-thumb {
   width: 100%;
-  height: 450%;
+  height: 360%;
   object-fit: cover;
   object-position: center;
 }
