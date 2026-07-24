@@ -292,8 +292,8 @@ if (musicPillDet) musicPillDet.addEventListener('click', toggleMusic);
    DOWNLOAD CARD BUTTON
 ════════════════════════════════════════════ */
 async function downloadWeddingCard(btn) {
-  const CARD_URL = 'assets/wedding-card.png';
-  const FILENAME = 'Fahad-Anshida-WeddingCard.png';
+  const CARD_URL = 'assets/Fahad-Anshida Invitation.png';
+  const FILENAME = 'Fahad-Anshida Invitation.png';
 
   const origText = btn.textContent;
   btn.textContent = 'Downloading…';
